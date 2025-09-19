@@ -1,0 +1,24 @@
+const express = require("express");
+const app = express();
+
+app.get("/mcp", (req, res) => {
+  res.json({ status: "ok", message: "Hello from MCP server!" });
+});
+
+const port = process.env.PORT || 3000;
+app.listen(port, () => {
+  console.log("MCP server running on port", port);
+});{
+  "name": "mpc-server",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": "18.x"
+  }
+}
